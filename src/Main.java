@@ -1,13 +1,24 @@
 public class Main {
     public static void main(String[] args) {
-        Carro carro1 = new Carro("Toyota", "Corolla", 2020);
-        Carro carro2 = new Carro("Honda", "Civic", 1800); // ano inválido
+        // a) O código abaixo NÃO compila. Erro: "Cannot resolve symbol 'x'"
+        // if (true) {
+        //     int x = 10;
+        // }
+        // System.out.println(x);
 
-        carro1.exibir();
-        carro2.exibir();
+        // b) Correção: declarar x fora do bloco if
+        int x;
+        if (true) {
+            x = 10;
+        } else {
+            x = 0;
+        }
+        System.out.println(x);
 
-        System.out.println("Ano do primeiro carro: " + Carro.ANO_PRIMEIRO_CARRO);
-
-        
+        // c) Escopo é o trecho de código onde uma variável existe e pode ser usada.
+        // No código original, x foi declarado DENTRO do bloco if { }.
+        // Ao sair do bloco, x deixa de existir.
+        // Por isso o System.out.println(x) fora do if gerava erro:
+        // x simplesmente não existia naquele ponto do código.
     }
 }
