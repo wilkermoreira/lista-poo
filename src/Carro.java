@@ -40,4 +40,8 @@ public class Carro {
     int idadeDoCarro() {
         return 2026 - ano;
     }
+
+    static void imprimirTotal() {
+
+    }
 }
