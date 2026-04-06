@@ -3,6 +3,12 @@ public class Carro {
     private String modelo;
     private int ano;
 
+    public Carro(String marca, String modelo, int ano) {
+        this.marca = marca;
+        this.modelo = modelo;
+        setAno(ano);
+    }
+
     public String getMarca() { return marca; }
     public void setMarca(String marca) { this.marca = marca; }
 
