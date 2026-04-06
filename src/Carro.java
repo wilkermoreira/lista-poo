@@ -12,13 +12,6 @@ public class Carro {
         totalCarros++;
     }
 
-    public Carro() {
-        this.marca = "Desconhecido";
-        this.modelo = "Desconhecido";
-        this.ano = 0;
-        totalCarros++;
-    }
-
     public String getMarca() { return marca; }
     public void setMarca(String marca) { this.marca = marca; }
 
@@ -36,13 +29,5 @@ public class Carro {
 
     void exibir() {
         System.out.println("Marca: " + marca + " | Modelo: " + modelo + " | Ano: " + ano);
-    }
-
-    int idadeDoCarro() {
-        return 2026 - ano;
-    }
-
-    static void imprimirTotal() {
-        System.out.println("Total de carros: " + totalCarros);
     }
 }
