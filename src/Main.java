@@ -1,11 +1,11 @@
 public class Main {
     public static void main(String[] args) {
-        int a = 10;
-        int b = a;
-        b = 99;
+        Carro c1 = new Carro("Fiat", "Uno", 2020);
+        Carro c2 = c1;
+        c2.setModelo("Palio");
 
-        System.out.println("a = " + a);
-        System.out.println("b = " + b);
+        System.out.println(c1.getModelo());
+        System.out.println(c2.getModelo());
 
         
     }
