@@ -9,6 +9,12 @@ public class Carro {
         setAno(ano);
     }
 
+    public Carro() {
+        this.marca = "Desconhecido";
+        this.modelo = "Desconhecido";
+        this.ano = 0;
+    }
+
     public String getMarca() { return marca; }
     public void setMarca(String marca) { this.marca = marca; }
 
