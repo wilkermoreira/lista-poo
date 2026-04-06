@@ -5,19 +5,19 @@ public class Main {
         ArrayList<Carro> carros = new ArrayList<>();
 
         Carro carro1 = new Carro();
-        carro1.marca = "Toyota";
-        carro1.modelo = "Corolla";
-        carro1.ano = 2020;
+        carro1.setMarca("Toyota");
+        carro1.setModelo("Corolla");
+        carro1.setAno(2020);
 
         Carro carro2 = new Carro();
-        carro2.marca = "Honda";
-        carro2.modelo = "Civic";
-        carro2.ano = 2018;
+        carro2.setMarca("Honda");
+        carro2.setModelo("Civic");
+        carro2.setAno(2018);
 
         Carro carro3 = new Carro();
-        carro3.marca = "Ford";
-        carro3.modelo = "Ka";
-        carro3.ano = 2019;
+        carro3.setMarca("Ford");
+        carro3.setModelo("Ka");
+        carro3.setAno(1800); 
 
         carros.add(carro1);
         carros.add(carro2);
