@@ -1,12 +1,13 @@
 public class Main {
     public static void main(String[] args) {
-        Carro c1 = new Carro("Fiat", "Uno", 2020);
-        Carro c2 = c1;
-        c2.setModelo("Palio");
-
-        System.out.println(c1.getModelo());
-        System.out.println(c2.getModelo());
+        Carro meuCarro = new Carro("VW", "Gol", 2015);
+        trocarModelo(meuCarro);
+        System.out.println(meuCarro.getModelo());
 
         
+    }
+
+    public static void trocarModelo(Carro c) {
+        c.setModelo("Fusca");
     }
 }
