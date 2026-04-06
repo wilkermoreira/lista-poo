@@ -1,5 +1,9 @@
+import java.util.ArrayList;
+
 public class Main {
     public static void main(String[] args) {
+        ArrayList<Carro> carros = new ArrayList<>();
+
         Carro carro1 = new Carro();
         carro1.marca = "Toyota";
         carro1.modelo = "Corolla";
@@ -10,12 +14,17 @@ public class Main {
         carro2.modelo = "Civic";
         carro2.ano = 2018;
 
-        carro1.exibir();
-        carro2.exibir();
+        Carro carro3 = new Carro();
+        carro3.marca = "Ford";
+        carro3.modelo = "Ka";
+        carro3.ano = 2019;
 
-        int idade1 = carro1.idadeDoCarro();
-        int idade2 = carro2.idadeDoCarro();
-        System.out.println("Idade do carro 1: " + idade1 + " anos");
-        System.out.println("Idade do carro 2: " + idade2 + " anos");
+        carros.add(carro1);
+        carros.add(carro2);
+        carros.add(carro3);
+
+        for (Carro c : carros) {
+            c.exibir();
+        }
     }
 }
